@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ subject }}</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body { font-family: Arial, sans-serif; }
+        .container { padding: 20px; border: 1px solid #eee; max-width: 600px; margin: 20px auto; }
+        .signature { margin-top: 30px; font-style: italic; color: #555; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <p><strong>{{ subject }}</strong></p>
+        <p>{{ greeting }}, {{ user.email }}!</p>
+        <p>{{ message_body }}</p>
+        <p class="signature">{{ signature }}</p>
+    </div>
+</body>
+</html>
