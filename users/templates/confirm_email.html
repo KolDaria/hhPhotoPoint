@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Подтверждение вашей электронной почты</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body { font-family: Arial, sans-serif; }
+        .container { padding: 20px; border: 1px solid #eee; max-width: 600px; margin: 20px auto; }
+        .signature { margin-top: 30px; font-style: italic; color: #555; }
+        a { color: #007bff; text-decoration: none; } /* Стиль для ссылок */
+    </style>
+</head>
+<body>
+    <div class="container">
+        <p>Здравствуйте, {{ user.email }}!</p>
+        <p>Пожалуйста, перейдите по ссылке для подтверждения вашей электронной почты:</p>
+        <p><a href="{{ confirmation_url }}">{{ confirmation_url }}</a></p>
+        <p class="signature">С уважением,<br>Команда вашего сайта.</p>
+    </div>
+</body>
+</html>

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Уведомления отправлены</title>
+</head>
+<body>
+    <h1>Уведомления отправлены</h1>
+    {% if messages %}
+        <ul>
+            {% for msg in messages %}
+                <li>{{ msg }}</li>
+            {% endfor %}
+        </ul>
+    {% else %}
+        <p>Не удалось отправить уведомления. Проверьте логи.</p>
+    {% endif %}
+</body>
+</html>
